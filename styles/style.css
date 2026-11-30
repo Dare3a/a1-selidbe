@@ -6451,7 +6451,7 @@ html {
     cursor: pointer;
 }
 
-/* assets/css/o-nama.css - prilagoditi promenljive postojećoj paleti sajta */
+/* str o nama */
 .a1-about-page {
     color: #1f2933;
 }
@@ -6493,9 +6493,20 @@ html {
 .a1-metric-card {
     height: 100%;
     padding: 24px;
-    background-color: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 8px;
+}
+
+.a1-trust-box {
+    background-color: #ffffff;
+}
+.a1-info-card {
+    background-color: #e4e6e7;
+}
+
+.a1-metric-card {
+    background-color: #22253d;
+    color: white;
 }
 
 .a1-about-section {
