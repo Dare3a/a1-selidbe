@@ -6530,3 +6530,20 @@ html {
 .a1-meta-list li + li {
     margin-top: 8px;
 }
+
+.btn-outline-red {
+    background-color: transparent;
+    color: #1f2933;
+    border: 2px solid red;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn-outline-red:hover {
+    background-color: #ffffff;
+}
+.yellow {
+    color: gold;
+}
