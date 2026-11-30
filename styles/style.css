@@ -6450,3 +6450,83 @@ html {
 .pointer-cursor {
     cursor: pointer;
 }
+
+/* assets/css/o-nama.css - prilagoditi promenljive postojećoj paleti sajta */
+.a1-about-page {
+    color: #1f2933;
+}
+
+.a1-about-hero {
+    padding: 64px 0;
+    background-color: #fff5f5;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.a1-eyebrow {
+    margin-bottom: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.a1-hero-title {
+    margin-bottom: 16px;
+    font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+    line-height: 1.2;
+}
+
+.a1-hero-lead {
+    margin-bottom: 24px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.a1-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.a1-trust-box,
+.a1-info-card,
+.a1-metric-card {
+    height: 100%;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.a1-about-section {
+    padding: 64px 0;
+}
+
+.a1-metrics-row {
+    margin-top: 24px;
+}
+
+.a1-metric-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.a1-metric-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.a1-metric-label {
+    font-size: 0.9rem;
+}
+
+.a1-meta-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.a1-meta-list li + li {
+    margin-top: 8px;
+}
