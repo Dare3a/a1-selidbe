@@ -6022,6 +6022,7 @@ ul, ol {
     font-size: 18px;
 }
 
+/* FAQ section */
 .faq-section {
     background-color: #fff5f5;
     /*padding: 60px 20px;*/
@@ -6056,7 +6057,10 @@ ul, ol {
 }
 
 .faq-question {
-    display: block;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
     background-color: #ff0000;
     color: #fff;
     font-size: 19px;
@@ -6071,17 +6075,37 @@ ul, ol {
     background-color: #cc0000;
 }
 
+.faq-question::after {
+    content: "+";
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.faq-toggle:checked + .faq-question::after {
+    content: "−";
+}
+
 .faq-answer {
     background-color: #fff;
     color: #333;
     font-size: 18px;
-    padding: 15px 20px;
-    display: none;
+    padding: 0 20px !important;
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
     border-radius: 0 0 8px 8px;
+    transition: max-height 0.35s ease, opacity 0.2s ease, padding 0.35s ease, visibility 0s linear 0.35s;
 }
 
 .faq-toggle:checked + .faq-question + .faq-answer {
-    display: block;
+    max-height: 500px;
+    opacity: 1;
+    visibility: visible;
+    padding: 15px 20px !important;
+    transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease, visibility 0s;
 }
 
 .opstine-beograd{
